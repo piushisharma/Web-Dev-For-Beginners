@@ -191,7 +191,7 @@ Understanding the extension installation process helps you anticipate the user e
 
 ![screenshot of the Edge browser showing the open edge://extensions page and open settings menu](images/install-on-edge.png)
 
-> **Important**: Make sure to toggle on developer mode and allow extensions from other stores when testing your own extensions.
+> **Important**: In Microsoft Edge, enable Developer mode to load and test your own extensions. Enable Allow extensions from other stores only when installing extensions from external stores, such as the Chrome Web Store.
 
 ### Development Extension Installation Process
 

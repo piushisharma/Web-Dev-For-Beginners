@@ -313,6 +313,8 @@ This is where the real fun begins! VSCode.dev's editor is packed with helpful fe
 2. Start typing and watch VSCode.dev help you out with colors, suggestions, and error spotting
 3. Save your work with Ctrl+S (Windows/Linux) or Cmd+S (Mac) – though it auto-saves too!
 
+**Remember:** The dot on a file tab indicates unsaved changes. Save the file using Cmd+S (Mac) or Ctrl+S (Windows/Linux).
+
 ![Editing files in VSCode.dev](../images/edit-a-file.png)
 
 **The cool stuff that happens while you code:**
